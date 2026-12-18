@@ -1,0 +1,19 @@
+{
+  "seed": 20261218,
+  "axis": "target",
+  "ids": 229,
+  "unique": 229,
+  "prefix": 1000,
+  "groups": [
+    153,
+    38,
+    38
+  ],
+  "pairs": [
+    78764,
+    18344,
+    21146
+  ],
+  "overlap": 0,
+  "sha256": "93cc7b0bc1266cbde2dd0a2c6544f1819a9a934c7dede95a1c58e35e02df8cf7"
+}

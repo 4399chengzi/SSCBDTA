@@ -1,0 +1,22 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Large checkpoints & transient run artifacts
+*.pt
+*.pth
+*.partial
+*.lock
+supplement/results/jobs/
+supplement/results/checks/
+supplement/results/*.log
+supplement/results/active.json
+supplement/results/fast_status.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

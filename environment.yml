@@ -1,0 +1,19 @@
+name: sscbdta
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch>=2.4.0
+      - numpy>=1.26.0
+      - pandas>=2.1.0
+      - scipy>=1.11.0
+      - scikit-learn>=1.4.0
+      - subword-nmt>=0.3.8
+      - lifelines>=0.28.0
+      - tqdm>=4.66.0
+      - rdkit>=2024.03.1
+      - openpyxl>=3.1.2
