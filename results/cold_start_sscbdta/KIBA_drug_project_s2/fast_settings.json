@@ -1,0 +1,37 @@
+{
+  "dataset": "KIBA",
+  "cold": "drug",
+  "variant": "project",
+  "seed": 2,
+  "split": "0b3a594b8e054211bd6683ce42ae69bea69e8150ca132ba7972a95aa4a7e030c",
+  "params": 464837578,
+  "stats": {
+    "drug": {
+      "limit": 50,
+      "observed_tokens": 1506,
+      "truncated": 7,
+      "entities": 2111
+    },
+    "target": {
+      "limit": 545,
+      "observed_tokens": 6714,
+      "truncated": 9,
+      "entities": 229
+    }
+  },
+  "center": 11.710223740769584,
+  "scale": 0.8346801913725368,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "vram_GiB": 39.49,
+  "full_gpu_optimizer": true,
+  "microbatch": 32,
+  "batch": 256,
+  "lr": 0.0002,
+  "patience": 4,
+  "epochs": 30,
+  "min_epochs": 6,
+  "relative_delta": 0.002,
+  "optimizer": "fused Adam",
+  "schedule": "plateau"
+}

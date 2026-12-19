@@ -1,0 +1,37 @@
+{
+  "dataset": "DAVIS",
+  "cold": "drug",
+  "variant": "short",
+  "seed": 2,
+  "split": "c42e951fd6c8ff49e12df640b5a83f3294f505a4202675580b0c72556754344c",
+  "params": 464689738,
+  "stats": {
+    "drug": {
+      "limit": 25,
+      "observed_tokens": 384,
+      "truncated": 1,
+      "entities": 68
+    },
+    "target": {
+      "limit": 272,
+      "observed_tokens": 7412,
+      "truncated": 225,
+      "entities": 442
+    }
+  },
+  "center": 5.40791962058756,
+  "scale": 0.8570152484169329,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "vram_GiB": 39.49,
+  "full_gpu_optimizer": true,
+  "microbatch": 32,
+  "batch": 256,
+  "lr": 0.0002,
+  "patience": 4,
+  "epochs": 30,
+  "min_epochs": 6,
+  "relative_delta": 0.002,
+  "optimizer": "fused Adam",
+  "schedule": "plateau"
+}

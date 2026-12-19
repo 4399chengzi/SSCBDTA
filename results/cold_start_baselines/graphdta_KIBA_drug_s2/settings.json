@@ -1,0 +1,19 @@
+{
+  "model": "graphdta",
+  "dataset": "KIBA",
+  "cold": "drug",
+  "seed": 2,
+  "split_sha256": "0b3a594b8e054211bd6683ce42ae69bea69e8150ca132ba7972a95aa4a7e030c",
+  "params": 1297505,
+  "center": 11.710223740769584,
+  "scale": 0.8346801913725368,
+  "lr": 0.0005,
+  "microbatch": 256,
+  "effective_batch": 256,
+  "max_epochs": 200,
+  "patience": 25,
+  "lr_patience": 8,
+  "amp": false,
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130"
+}

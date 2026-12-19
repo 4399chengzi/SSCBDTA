@@ -1,0 +1,19 @@
+{
+  "model": "mrbdta",
+  "dataset": "KIBA",
+  "cold": "target",
+  "seed": 2,
+  "split_sha256": "93cc7b0bc1266cbde2dd0a2c6544f1819a9a934c7dede95a1c58e35e02df8cf7",
+  "params": 3395200,
+  "center": 11.691455994684958,
+  "scale": 0.8215305005155105,
+  "lr": 0.001,
+  "microbatch": 32,
+  "effective_batch": 256,
+  "max_epochs": 100,
+  "patience": 15,
+  "lr_patience": 5,
+  "amp": true,
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130"
+}

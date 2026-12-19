@@ -1,0 +1,18 @@
+{
+  "epoch": 21,
+  "n": 5168,
+  "mse": 0.7452317990708354,
+  "ci": 0.7560579777918982,
+  "rm2": 0.2964979083066053,
+  "pred_sd": 0.5002780529410034,
+  "mean_baseline": 1.0491665215098673,
+  "model": "mrbdta",
+  "dataset": "DAVIS",
+  "cold": "target",
+  "seed": 2,
+  "split_sha256": "c0d76002d6cfdce21c587723b1e436dc3ec7227fcdb01934f17a0eef09835dd7",
+  "best_epoch": 21,
+  "best_valid_mse": 0.49347004559168434,
+  "stopped_at": 37,
+  "test_csv": "test_21.csv"
+}

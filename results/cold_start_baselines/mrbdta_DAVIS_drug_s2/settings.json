@@ -1,0 +1,19 @@
+{
+  "model": "mrbdta",
+  "dataset": "DAVIS",
+  "cold": "drug",
+  "seed": 2,
+  "split_sha256": "c42e951fd6c8ff49e12df640b5a83f3294f505a4202675580b0c72556754344c",
+  "params": 3395200,
+  "center": 5.40791962058756,
+  "scale": 0.8570152484169329,
+  "lr": 0.001,
+  "microbatch": 32,
+  "effective_batch": 256,
+  "max_epochs": 100,
+  "patience": 15,
+  "lr_patience": 5,
+  "amp": true,
+  "device": "Tesla T4",
+  "torch": "2.14.1+cu130"
+}

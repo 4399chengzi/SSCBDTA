@@ -30,7 +30,9 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument('--seed',type=int,default=2)
     p.add_argument('--wait-initial',action='store_true')
+    p.add_argument('--skip',nargs='*',default=[])
     a=p.parse_args()
+    skip_set=set(a.skip)
     guard=lock(base/'fast.lock')
     if guard is None:sys.exit('A fast queue is already waiting or running')
     status=base/'fast_status.json'
@@ -56,6 +58,7 @@ def main():
                 write_status(status,state='paused')
                 sys.exit(42)
             name=f'{ds}_{axis}_{v}_s{a.seed}'
+            if name in skip_set:continue
             path=base/'jobs'/name
             if (path/'final.json').exists():continue
             log=path/'validation.jsonl'

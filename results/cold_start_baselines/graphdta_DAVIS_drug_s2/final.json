@@ -1,0 +1,18 @@
+{
+  "epoch": 1,
+  "n": 4862,
+  "mse": 1.047299998351998,
+  "ci": 0.7236909370200449,
+  "rm2": 0.13414274167529086,
+  "pred_sd": 0.4501898688210049,
+  "mean_baseline": 1.2127212468063326,
+  "model": "graphdta",
+  "dataset": "DAVIS",
+  "cold": "drug",
+  "seed": 2,
+  "split_sha256": "c42e951fd6c8ff49e12df640b5a83f3294f505a4202675580b0c72556754344c",
+  "best_epoch": 1,
+  "best_valid_mse": 0.5942761079283017,
+  "stopped_at": 27,
+  "test_csv": "test_1.csv"
+}

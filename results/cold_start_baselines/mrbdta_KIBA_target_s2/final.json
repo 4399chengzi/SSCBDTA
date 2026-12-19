@@ -1,0 +1,18 @@
+{
+  "epoch": 28,
+  "n": 21146,
+  "mse": 0.5611736497372181,
+  "ci": 0.6837424230146186,
+  "rm2": 0.29557974095530026,
+  "pred_sd": 0.6390911917376398,
+  "mean_baseline": 0.8304040367199301,
+  "model": "mrbdta",
+  "dataset": "KIBA",
+  "cold": "target",
+  "seed": 2,
+  "split_sha256": "93cc7b0bc1266cbde2dd0a2c6544f1819a9a934c7dede95a1c58e35e02df8cf7",
+  "best_epoch": 28,
+  "best_valid_mse": 0.481748964134929,
+  "stopped_at": 44,
+  "test_csv": "test_28.csv"
+}
