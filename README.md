@@ -31,16 +31,13 @@
 
 ## 🧩 Architecture
 
-```text
-Drug SMILES ──┬── Char Stream (L=100)  ──► Mean Pool ──┐
-              └── BPE Subwords (L=50)  ────────────────┼──► (+) ──► Shared Transformer (×2) ──► X^AD (50×384)
-                                                       │                                              │
-Protein Seq ──┬── Char Stream (L=1000) ──► Mean Pool ──┤                                              ▼
-              └── BPE Subwords (L=545) ────────────────┴──► (+) ──► Shared Transformer (×2) ──► D2T Cross-Attn (Q=Target, K/V=Drug)
-                                                                                                      │
-                                                                                                      ▼
-               Regression Output Y ◄── MLP Decoder (872k→512→64→32→1) ◄── Criss-Cross Attn ◄── 3×3 Conv (384→32) ◄── Element-wise Product & View
-```
+<p align="center">
+  <img src="assets/Figure_1_architecture.png" alt="Overview of the SSCBDTA architecture" width="100%">
+</p>
+
+<p align="center">
+  <em><b>Overview of SSCBDTA.</b> (a) End-to-end prediction pipeline. (b) Whole-seq character encoding and pooling. (c) Sub-seq BPE encoding. (d) Target-query D2T cross-attention. (e) Criss-cross attention over the reshaped computational grid. (f) Regression decoder.</em>
+</p>
 
 | Stage | Output Tensor Shape | Core Operation | Padding / Masking |
 | :--- | :--- | :--- | :--- |
@@ -117,6 +114,7 @@ All cold-drug and cold-target partitions enforce zero entity overlap on the held
 
 ```text
 SSCBDTA/
+├── assets/                 # High-resolution architecture diagram (Figure_1_architecture.png)
 ├── model/                  # SSCBDTA architecture (local_d2t.py, Transformer, D2T cross-attention)
 ├── cc_attention/           # Criss-Cross Attention module (functions.py)
 ├── data/                   # Character & BPE tokenization utilities, rm2 metric
