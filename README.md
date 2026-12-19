@@ -89,7 +89,7 @@ python supplement/fast_fit.py KIBA drug full --seed 2 --until 30
 python scripts/run_ablation_colab.py --repo-root . --results-root ./results --jobs KIBA:target:full --seed 2
 
 # 4) Reproduce matched GraphDTA (GIN) & MRBDTA baselines
-python scripts/run_baselines_colab.py --models graphdta mrbdta --datasets DAVIS KIBA --axes drug target --seed 2
+python scripts/run_baselines_colab.py --root . --out ./out_baselines --models graphdta mrbdta --datasets DAVIS KIBA --axes drug target --seed 2
 
 # 5) Run group-level paired significance testing (10,000 bootstrap + sign-flip + Wilcoxon)
 python supplement/paired.py <model_test.csv> <baseline_test.csv> <split_indices.npz>
